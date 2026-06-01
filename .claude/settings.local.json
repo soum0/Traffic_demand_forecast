@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/soumsingh/Desktop/Hackathon/env/bin/pip list *)",
+      "Bash(python3 *)",
+      "Bash(/Users/soumsingh/Desktop/Hackathon/env/bin/python3 -c ' *)",
+      "Bash(/Users/soumsingh/Desktop/Hackathon/env/bin/python3 *)",
+      "Bash(/Users/soumsingh/Desktop/Hackathon/env/bin/pip install *)"
+    ]
+  }
+}
